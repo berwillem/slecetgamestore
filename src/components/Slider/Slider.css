@@ -1,0 +1,7 @@
+.slider {
+  background-image: url("../../assets/images/slider.avif");
+  background-repeat: no-repeat;
+  height: 85vh;
+  background-position: center;
+  background-size: cover;
+}
